@@ -1,8 +1,24 @@
-# WSL NetBIOS Guard v1.0.0
+# WSL NetBIOS Guard
 
-A Windows PowerShell 5.1 desktop utility for Windows 11 hosts using a WSL 2 Hyper-V virtual Ethernet adapter. Inspect TCP and UDP ports 137, 138 and 139 across Windows, disable NetBIOS over TCP/IP on the WSL adapter, and optionally repeat the check after adapter recreation.
+[![Latest release](https://img.shields.io/github/v/release/venkatasr72025-alt/WSL-NetBIOS-Guard)](https://github.com/venkatasr72025-alt/WSL-NetBIOS-Guard/releases/latest)
+[![MIT license](https://img.shields.io/github/license/venkatasr72025-alt/WSL-NetBIOS-Guard)](LICENSE)
+![Windows 11](https://img.shields.io/badge/Windows-11-0078D4)
+![Windows PowerShell 5.1](https://img.shields.io/badge/Windows%20PowerShell-5.1-006E68)
+
+Check which Windows interfaces have TCP or UDP bindings on ports **137, 138 and 139**. Disable NetBIOS over TCP/IP on the WSL 2 virtual Ethernet adapter once, or install a scheduled task to reapply the setting when Windows recreates the adapter.
+
+[Download the latest release](https://github.com/venkatasr72025-alt/WSL-NetBIOS-Guard/releases/latest) · [Run the GUI](#run) · [Review the recovery test](#full-adapter-recreation-test)
 
 **Windows can temporarily bind NetBIOS ports during adapter recreation.** In one full recreation test, UDP 137, UDP 138 and TCP 139 stayed bound for about **116 seconds** in total. The saved setting showed Disabled while the sockets were still bound. The task waits for WSL and Docker to appear idle before refreshing the adapter. Active workloads can delay recovery indefinitely. Keep appropriate inbound firewall rules in place. Guard does not change firewall policy or guarantee uninterrupted closure.
+
+## Screenshots
+
+| Read-only check | Administrator view |
+| --- | --- |
+| [![Read-only check showing no TCP listeners or UDP bindings](docs/screenshots/read-only.png)](docs/screenshots/read-only.png) | [![Administrator view showing three live bindings despite the saved Disabled setting](docs/screenshots/bindings.png)](docs/screenshots/bindings.png) |
+| Check all Windows interfaces without changing settings. | See which sockets remain bound while WSL or Docker is active. |
+
+The screenshots use sample data. Select either image to view it at full size.
 
 ## Run
 

@@ -87,3 +87,5 @@ Microsoft references include [NetbiosOptions](https://learn.microsoft.com/en-us/
 ## License
 
 [MIT License](LICENSE)
+
+<!-- Temporary pull request trigger check. -->

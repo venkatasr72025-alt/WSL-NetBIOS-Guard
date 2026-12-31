@@ -1,5 +1,6 @@
 # WSL NetBIOS Guard
 
+[![PowerShell tests](https://github.com/venkatasr72025-alt/WSL-NetBIOS-Guard/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/venkatasr72025-alt/WSL-NetBIOS-Guard/actions/workflows/tests.yml)
 [![Latest release](https://img.shields.io/github/v/release/venkatasr72025-alt/WSL-NetBIOS-Guard)](https://github.com/venkatasr72025-alt/WSL-NetBIOS-Guard/releases/latest)
 [![MIT license](https://img.shields.io/github/license/venkatasr72025-alt/WSL-NetBIOS-Guard)](LICENSE)
 ![Windows 11](https://img.shields.io/badge/Windows-11-0078D4)
